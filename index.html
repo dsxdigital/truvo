@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRUVO — Спецтехника рядом! Аренда и продажа техники в Кыргызстане</title>
+<meta name="description" content="Цифровая платформа для поиска, аренды и продажи спецтехники и коммерческого транспорта в Кыргызстане. Быстро, прозрачно и без посредников.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a class="logo" href="#">TRU<span>VO</span></a>
+  <div class="nav-links">
+    <a href="#categories">Категории</a>
+    <a href="#listings">Объявления</a>
+    <a href="#rent">Аренда</a>
+    <a href="#services">Услуги</a>
+    <a href="#contacts">Контакты</a>
+  </div>
+  <div style="display:flex;align-items:center;gap:10px">
+    <div class="lang-switcher">
+      <button class="lang-btn active" onclick="setLang('ru')">РУ</button>
+      <button class="lang-btn" onclick="setLang('ky')">КЫ</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+    </div>
+    <button class="btn-nav" onclick="openModal()">+ Разместить</button>
+    <button class="burger" aria-label="Меню"><i class="ti ti-menu-2"></i></button>
+  </div>
+</nav>
+
+<div class="mobile-menu">
+
+  <a href="#home">Главная</a>
+
+  <a href="#categories">Категории</a>
+
+  <a href="#listings">Объявления</a>
+
+  <a href="#contact">Контакты</a>
+
+  <a href="#" class="mobile-btn">
+    Разместить объявление
+  </a>
+
+</div>
+
+
+<!-- HERO -->
+<section class="hero">
+  <h1 id="hero-title">Спецтехника рядом — <span>найди, арендуй, купи</span> по всему Кыргызстану</h1>
+  <p id="hero-sub">Единый цифровой рынок спецтехники и коммерческого транспорта — быстрый, прозрачный и доступный.</p>
+  <div class="hero-btns">
+    <a class="btn-primary" href="#listings"><i class="ti ti-tag"></i><span id="btn-post">Купить</span></a>
+    <a class="btn-outline" href="#services"><i class="ti ti-tools"></i><span id="btn-find">Услуги</span></a>
+  </div>
+  <div class="search-wrap">
+    <select id="search-cat" aria-label="Категория">
+      <option value="">Все категории</option>
+      <option>Спецтехника</option>
+      <option>Сельхозтехника</option>
+      <option>Грузовой транспорт</option>
+      <option>Автобусы / Микроавтобусы</option>
+      <option>Прицепы и полуприцепы</option>
+      <option>Запчасти</option>
+      <option>Аренда / Услуги</option>
+    </select>
+    <select aria-label="Город">
+      <option>Весь Кыргызстан</option>
+      <option>Бишкек</option>
+      <option>Ош</option>
+      <option>Джалал-Абад</option>
+      <option>Каракол</option>
+      <option>Нарын</option>
+      <option>Талас</option>
+    </select>
+    <input type="text" placeholder="Модель, марка, ключевое слово..." aria-label="Поиск">
+    <button><i class="ti ti-search"></i> Найти</button>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat"><div class="stat-num">4 820+</div><div class="stat-label">Объявлений</div></div>
+  <div class="stat"><div class="stat-num">1 240+</div><div class="stat-label">Продавцов</div></div>
+  <div class="stat"><div class="stat-num">320+</div><div class="stat-label">Компаний</div></div>
+  <div class="stat"><div class="stat-num">7</div><div class="stat-label">Регионов</div></div>
+</div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div class="section-header">
+    <h2 class="section-title">Популярные категории</h2>
+    <a class="see-all" href="#">Все категории <i class="ti ti-arrow-right"></i></a>
+  </div>
+<style>
+.cats-visual{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.cat-v{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;cursor:pointer;transition:border-color .15s,transform .15s}
+.cat-v:hover{border-color:var(--gold);transform:translateY(-3px)}
+.cat-v svg{width:100%;height:110px;display:block;background:#111827}
+.cat-v-info{padding:10px 12px}
+.cat-v-name{font-size:13px;font-weight:600;color:#e2e8f0;margin-bottom:2px}
+.cat-v-count{font-size:11px;color:var(--muted)}
+</style>
+<div class="cats-visual">
+
+<!-- Экскаватор -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ground -->
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Tracks -->
+  <rect x="10" y="76" width="80" height="14" rx="7" fill="#334155"/>
+  <circle cx="22" cy="83" r="7" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="78" cy="83" r="7" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="22" y="77" width="56" height="12" rx="2" fill="#1e293b"/>
+  <!-- Body -->
+  <rect x="20" y="55" width="62" height="26" rx="4" fill="#F5C542"/>
+  <rect x="30" y="60" width="22" height="16" rx="3" fill="#0d1320" opacity="0.6"/>
+  <!-- Boom base -->
+  <line x1="75" y1="62" x2="118" y2="28" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+  <!-- Arm -->
+  <line x1="118" y1="28" x2="140" y2="52" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+  <!-- Bucket -->
+  <path d="M140 52 L150 60 L145 68 L132 62 Z" fill="#F5C542"/>
+  <!-- Hydraulic cylinders -->
+  <line x1="82" y1="58" x2="104" y2="38" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <line x1="118" y1="28" x2="130" y2="46" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Cabin -->
+  <rect x="58" y="44" width="28" height="18" rx="3" fill="#1e3a5f"/>
+  <rect x="61" y="47" width="12" height="10" rx="2" fill="#60a5fa" opacity="0.5"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Экскаваторы</div><div class="cat-v-count">284 объявл.</div></div>
+</div>
+
+<!-- Бульдозер -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Tracks -->
+  <rect x="8" y="74" width="100" height="16" rx="8" fill="#334155"/>
+  <circle cx="20" cy="82" r="8" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="96" cy="82" r="8" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="20" y="75" width="76" height="14" rx="2" fill="#1e293b"/>
+  <!-- Body -->
+  <rect x="22" y="52" width="68" height="28" rx="4" fill="#F5C542"/>
+  <!-- Cabin -->
+  <rect x="55" y="38" width="32" height="22" rx="3" fill="#1e3a5f"/>
+  <rect x="58" y="41" width="14" height="12" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Blade -->
+  <rect x="4" y="54" width="20" height="28" rx="3" fill="#94a3b8"/>
+  <rect x="2" y="52" width="6" height="32" rx="2" fill="#64748b"/>
+  <!-- Ripper back -->
+  <path d="M90 72 L100 72 L102 86 L88 86 Z" fill="#64748b"/>
+  <line x1="95" y1="82" x2="95" y2="90" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Бульдозеры</div><div class="cat-v-count">96 объявл.</div></div>
+</div>
+
+<!-- Автокран -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Wheels -->
+  <circle cx="30" cy="84" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="30" cy="84" r="4" fill="#334155"/>
+  <circle cx="70" cy="84" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="70" cy="84" r="4" fill="#334155"/>
+  <circle cx="110" cy="84" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="110" cy="84" r="4" fill="#334155"/>
+  <!-- Truck body -->
+  <rect x="10" y="62" width="110" height="26" rx="4" fill="#F5C542"/>
+  <!-- Cabin -->
+  <rect x="110" y="50" width="34" height="38" rx="4" fill="#F5C542"/>
+  <rect x="114" y="53" width="16" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Outriggers -->
+  <rect x="14" y="84" width="6" height="8" fill="#94a3b8"/>
+  <rect x="100" y="84" width="6" height="8" fill="#94a3b8"/>
+  <!-- Turntable -->
+  <rect x="42" y="54" width="30" height="12" rx="3" fill="#334155"/>
+  <circle cx="57" cy="58" r="6" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <!-- Boom -->
+  <line x1="57" y1="54" x2="90" y2="6" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="70" y1="46" x2="88" y2="6" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+  <!-- Hook line -->
+  <line x1="90" y1="6" x2="90" y2="24" stroke="#475569" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <path d="M87 24 Q90 28 93 24" stroke="#F5C542" stroke-width="2" fill="none"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Автокраны</div><div class="cat-v-count">143 объявл.</div></div>
+</div>
+
+<!-- Погрузчик -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Tracks -->
+  <rect x="8" y="73" width="96" height="16" rx="8" fill="#334155"/>
+  <circle cx="20" cy="81" r="8" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="92" cy="81" r="8" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="20" y="74" width="72" height="14" rx="2" fill="#1e293b"/>
+  <!-- Body -->
+  <rect x="20" y="52" width="65" height="26" rx="4" fill="#F5C542"/>
+  <!-- Cabin -->
+  <rect x="52" y="38" width="28" height="20" rx="3" fill="#1e3a5f"/>
+  <rect x="55" y="41" width="14" height="12" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Lift arms -->
+  <line x1="24" y1="60" x2="18" y2="38" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="36" y1="60" x2="30" y2="38" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Bucket -->
+  <path d="M10 38 L34 38 L34 52 L8 52 Q6 44 10 38 Z" fill="#64748b"/>
+  <!-- Hydraulic -->
+  <line x1="30" y1="56" x2="22" y2="44" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Погрузчики</div><div class="cat-v-count">97 объявл.</div></div>
+</div>
+
+<!-- Грузовик самосвал -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Wheels -->
+  <circle cx="38" cy="84" r="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="38" cy="84" r="4" fill="#334155"/>
+  <circle cx="120" cy="84" r="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="120" cy="84" r="4" fill="#334155"/>
+  <circle cx="140" cy="84" r="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="140" cy="84" r="4" fill="#334155"/>
+  <!-- Chassis -->
+  <rect x="10" y="74" width="140" height="10" rx="2" fill="#334155"/>
+  <!-- Dump body -->
+  <path d="M10 40 L130 40 L140 74 L10 74 Z" fill="#F5C542"/>
+  <rect x="10" y="36" width="124" height="6" rx="2" fill="#64748b"/>
+  <!-- Cab -->
+  <rect x="108" y="46" width="42" height="32" rx="4" fill="#1e3a5f"/>
+  <rect x="112" y="49" width="18" height="16" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Exhaust -->
+  <rect x="146" y="36" width="4" height="18" rx="2" fill="#334155"/>
+  <!-- Load lines -->
+  <line x1="50" y1="42" x2="50" y2="72" stroke="#64748b" stroke-width="1" opacity="0.5"/>
+  <line x1="80" y1="42" x2="80" y2="72" stroke="#64748b" stroke-width="1" opacity="0.5"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Самосвалы</div><div class="cat-v-count">518 объявл.</div></div>
+</div>
+
+<!-- Автовышка -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Wheels -->
+  <circle cx="32" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="32" cy="83" r="4" fill="#334155"/>
+  <circle cx="112" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="112" cy="83" r="4" fill="#334155"/>
+  <!-- Truck body -->
+  <rect x="10" y="62" width="130" height="24" rx="4" fill="#F5C542"/>
+  <!-- Cab -->
+  <rect x="108" y="50" width="34" height="36" rx="4" fill="#F5C542"/>
+  <rect x="112" y="53" width="16" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Outriggers -->
+  <rect x="16" y="84" width="6" height="8" fill="#94a3b8"/>
+  <rect x="100" y="84" width="6" height="8" fill="#94a3b8"/>
+  <!-- Boom sections -->
+  <rect x="38" y="54" width="10" height="34" rx="3" fill="#94a3b8"/>
+  <rect x="40" y="28" width="8" height="30" rx="2" fill="#64748b"/>
+  <rect x="41" y="10" width="6" height="22" rx="2" fill="#475569"/>
+  <!-- Basket -->
+  <rect x="35" y="4" width="18" height="10" rx="2" fill="#1e3a5f" stroke="#F5C542" stroke-width="1.5"/>
+  <line x1="35" y1="4" x2="35" y2="14" stroke="#F5C542" stroke-width="1.5"/>
+  <line x1="53" y1="4" x2="53" y2="14" stroke="#F5C542" stroke-width="1.5"/>
+  <!-- Person in basket -->
+  <circle cx="44" cy="7" r="2" fill="#60a5fa"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Автовышки</div><div class="cat-v-count">143 объявл.</div></div>
+</div>
+
+<!-- Трактор -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Big rear wheel -->
+  <circle cx="96" cy="78" r="22" fill="#1e293b" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="96" cy="78" r="10" fill="#334155"/>
+  <!-- Spokes -->
+  <line x1="96" y1="56" x2="96" y2="100" stroke="#475569" stroke-width="1.5"/>
+  <line x1="74" y1="78" x2="118" y2="78" stroke="#475569" stroke-width="1.5"/>
+  <line x1="80" y1="62" x2="112" y2="94" stroke="#475569" stroke-width="1.5"/>
+  <line x1="112" y1="62" x2="80" y2="94" stroke="#475569" stroke-width="1.5"/>
+  <!-- Small front wheel -->
+  <circle cx="36" cy="84" r="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="36" cy="84" r="5" fill="#334155"/>
+  <!-- Body -->
+  <path d="M34 62 L78 58 L80 80 L34 80 Z" fill="#F5C542" rx="3"/>
+  <!-- Engine hood -->
+  <rect x="14" y="66" width="24" height="18" rx="3" fill="#64748b"/>
+  <rect x="10" y="68" width="6" height="14" rx="2" fill="#475569"/>
+  <!-- Cabin -->
+  <rect x="72" y="44" width="26" height="22" rx="3" fill="#1e3a5f"/>
+  <rect x="75" y="47" width="12" height="12" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Exhaust pipe -->
+  <rect x="20" y="58" width="4" height="12" rx="2" fill="#334155"/>
+  <!-- Hitch -->
+  <rect x="116" y="76" width="12" height="5" rx="2" fill="#64748b"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Тракторы</div><div class="cat-v-count">211 объявл.</div></div>
+</div>
+
+<!-- Автобус -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Wheels -->
+  <circle cx="34" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="34" cy="83" r="4" fill="#334155"/>
+  <circle cx="124" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="124" cy="83" r="4" fill="#334155"/>
+  <!-- Bus body -->
+  <rect x="6" y="44" width="148" height="42" rx="6" fill="#F5C542"/>
+  <!-- Roof -->
+  <rect x="8" y="40" width="144" height="10" rx="4" fill="#64748b"/>
+  <!-- Windows row -->
+  <rect x="14" y="50" width="20" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <rect x="40" y="50" width="20" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <rect x="66" y="50" width="20" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <rect x="92" y="50" width="20" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <rect x="118" y="50" width="22" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Front windshield -->
+  <rect x="134" y="45" width="16" height="18" rx="2" fill="#60a5fa" opacity="0.7"/>
+  <!-- Door -->
+  <rect x="60" y="66" width="16" height="18" rx="2" fill="#1e293b" opacity="0.5"/>
+  <!-- Headlights -->
+  <circle cx="150" cy="72" r="4" fill="#fef08a" opacity="0.8"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Автобусы</div><div class="cat-v-count">74 объявл.</div></div>
+</div>
+
+<!-- Прицеп -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Axles/wheels -->
+  <circle cx="100" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="100" cy="83" r="4" fill="#334155"/>
+  <circle cx="122" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="122" cy="83" r="4" fill="#334155"/>
+  <!-- Trailer body -->
+  <rect x="14" y="52" width="130" height="34" rx="4" fill="#334155"/>
+  <rect x="14" y="50" width="130" height="6" rx="2" fill="#475569"/>
+  <!-- Container lines -->
+  <line x1="50" y1="52" x2="50" y2="86" stroke="#1e293b" stroke-width="2"/>
+  <line x1="86" y1="52" x2="86" y2="86" stroke="#1e293b" stroke-width="2"/>
+  <line x1="112" y1="52" x2="112" y2="86" stroke="#1e293b" stroke-width="2"/>
+  <!-- Hitch bar -->
+  <rect x="6" y="72" width="12" height="5" rx="2" fill="#64748b"/>
+  <circle cx="8" cy="74" r="4" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <!-- Side marker lights -->
+  <circle cx="20" cy="56" r="3" fill="#F5C542" opacity="0.8"/>
+  <circle cx="136" cy="56" r="3" fill="#ef4444" opacity="0.8"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Прицепы</div><div class="cat-v-count">162 объявл.</div></div>
+</div>
+
+<!-- Эвакуатор -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Wheels -->
+  <circle cx="32" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="32" cy="83" r="4" fill="#334155"/>
+  <circle cx="118" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="118" cy="83" r="4" fill="#334155"/>
+  <!-- Truck body -->
+  <rect x="10" y="62" width="136" height="24" rx="4" fill="#F5C542"/>
+  <!-- Cabin -->
+  <rect x="110" y="48" width="36" height="38" rx="4" fill="#F5C542"/>
+  <rect x="114" y="51" width="18" height="15" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Tilt platform -->
+  <path d="M10 62 L106 62 L106 74 L10 74 Z" fill="#64748b"/>
+  <path d="M106 62 L130 50 L130 62 Z" fill="#475569"/>
+  <!-- Winch -->
+  <circle cx="22" cy="68" r="5" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Cable -->
+  <line x1="22" y1="63" x2="120" y2="50" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <!-- Car being towed (small) -->
+  <rect x="54" y="48" width="48" height="18" rx="3" fill="#1e3a5f"/>
+  <rect x="58" y="44" width="32" height="10" rx="3" fill="#1e3a5f"/>
+  <circle cx="62" cy="66" r="5" fill="#334155"/>
+  <circle cx="92" cy="66" r="5" fill="#334155"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Эвакуаторы</div><div class="cat-v-count">87 объявл.</div></div>
+</div>
+
+<!-- Бетономешалка -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Wheels -->
+  <circle cx="32" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="32" cy="83" r="4" fill="#334155"/>
+  <circle cx="115" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="115" cy="83" r="4" fill="#334155"/>
+  <!-- Truck body -->
+  <rect x="10" y="62" width="136" height="24" rx="4" fill="#F5C542"/>
+  <!-- Cab -->
+  <rect x="108" y="50" width="36" height="36" rx="4" fill="#F5C542"/>
+  <rect x="112" y="53" width="18" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Drum -->
+  <ellipse cx="60" cy="56" rx="34" ry="24" fill="#334155" stroke="#475569" stroke-width="2"/>
+  <!-- Drum spiral -->
+  <path d="M36 50 Q50 40 70 52 Q82 60 76 72" stroke="#64748b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M32 60 Q44 50 64 62 Q76 70 72 78" stroke="#64748b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Chute -->
+  <path d="M28 72 L14 86 L20 86 L34 74 Z" fill="#64748b"/>
+  <!-- Input hopper -->
+  <path d="M70 36 L90 36 L82 48 L72 48 Z" fill="#475569"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Бетономешалки</div><div class="cat-v-count">58 объявл.</div></div>
+</div>
+
+<!-- Минивэн Спринтер -->
+<div class="cat-v">
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="88" width="160" height="22" fill="#0d1320"/>
+  <rect x="0" y="86" width="160" height="4" fill="#1e293b"/>
+  <!-- Wheels -->
+  <circle cx="34" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="34" cy="83" r="4" fill="#334155"/>
+  <circle cx="118" cy="83" r="9" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="118" cy="83" r="4" fill="#334155"/>
+  <!-- Van body -->
+  <rect x="8" y="52" width="140" height="34" rx="6" fill="#1e3a5f"/>
+  <!-- Roof high section -->
+  <rect x="30" y="36" width="90" height="22" rx="5" fill="#1e3a5f"/>
+  <!-- Windshield -->
+  <path d="M120 36 L148 52 L148 66 L120 66 Z" fill="#60a5fa" opacity="0.5" rx="2"/>
+  <!-- Side windows -->
+  <rect x="36" y="40" width="18" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <rect x="60" y="40" width="18" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <rect x="84" y="40" width="18" height="14" rx="2" fill="#60a5fa" opacity="0.5"/>
+  <!-- Sliding door -->
+  <rect x="58" y="58" width="40" height="22" rx="2" fill="#152b4a"/>
+  <!-- Headlight -->
+  <rect x="140" y="58" width="8" height="8" rx="1" fill="#fef08a" opacity="0.8"/>
+  <!-- Logo strip -->
+  <rect x="8" y="62" width="140" height="3" fill="#F5C542" opacity="0.4"/>
+</svg>
+<div class="cat-v-info"><div class="cat-v-name">Минивэны / Спринтеры</div><div class="cat-v-count">420 объявл.</div></div>
+</div>
+
+</div>
+</section>
+
+<!-- VIP LISTINGS -->
+<section class="alt" id="listings">
+  <div class="section-header">
+    <h2 class="section-title">⭐ VIP объявления</h2>
+    <a class="see-all" href="#">Смотреть все <i class="ti ti-arrow-right"></i></a>
+  </div>
+  <div class="listings">
+    <div class="listing-card">
+      <div class="listing-img"><i class="ti ti-crane" aria-hidden="true"></i>
+        <div class="listing-badges"><span class="badge-vip">VIP</span></div>
+        <button class="listing-fav" onclick="toggleFav(this)" aria-label="В избранное"><i class="ti ti-heart"></i></button>
+      </div>
+      <div class="listing-body">
+        <div class="listing-title">Экскаватор Komatsu PC200-8</div>
+        <div class="listing-price">4 800 000 сом</div>
+        <div class="listing-meta">
+          <span class="listing-tag"><i class="ti ti-map-pin" aria-hidden="true"></i>Бишкек</span>
+          <span class="listing-tag"><i class="ti ti-calendar" aria-hidden="true"></i>2019</span>
+          <span class="listing-tag"><i class="ti ti-gauge" aria-hidden="true"></i>3 200 м/ч</span>
+        </div>
+      </div>
+    </div>
+    <div class="listing-card">
+      <div class="listing-img"><i class="ti ti-truck" aria-hidden="true"></i>
+        <div class="listing-badges"><span class="badge-vip">VIP</span></div>
+        <button class="listing-fav" onclick="toggleFav(this)" aria-label="В избранное"><i class="ti ti-heart"></i></button>
+      </div>
+      <div class="listing-body">
+        <div class="listing-title">Volvo FH500 тягач</div>
+        <div class="listing-price">9 200 000 сом</div>
+        <div class="listing-meta">
+          <span class="listing-tag"><i class="ti ti-map-pin" aria-hidden="true"></i>Ош</span>
+          <span class="listing-tag"><i class="ti ti-calendar" aria-hidden="true"></i>2021</span>
+          <span class="listing-tag"><i class="ti ti-road" aria-hidden="true"></i>420 000 км</span>
+        </div>
+      </div>
+    </div>
+    <div class="listing-card">
+      <div class="listing-img"><i class="ti ti-tractor" aria-hidden="true"></i>
+        <div class="listing-badges"><span class="badge-vip">VIP</span><span class="badge-rent" style="margin-left:4px">Аренда</span></div>
+        <button class="listing-fav" onclick="toggleFav(this)" aria-label="В избранное"><i class="ti ti-heart"></i></button>
+      </div>
+      <div class="listing-body">
+        <div class="listing-title">Трактор John Deere 5075E</div>
+        <div class="listing-price">8 500 сом / сут</div>
+        <div class="listing-meta">
+          <span class="listing-tag"><i class="ti ti-map-pin" aria-hidden="true"></i>Джалал-Абад</span>
+          <span class="listing-tag"><i class="ti ti-calendar" aria-hidden="true"></i>2020</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW LISTINGS -->
+<section>
+  <div class="section-header">
+    <h2 class="section-title">Новые объявления</h2>
+    <a class="see-all" href="#">Смотреть все <i class="ti ti-arrow-right"></i></a>
+  </div>
+  <div class="listings">
+    <div class="listing-card">
+      <div class="listing-img"><i class="ti ti-bulldozer" aria-hidden="true"></i>
+        <div class="listing-badges"><span class="badge-top">TOP</span></div>
+        <button class="listing-fav" onclick="toggleFav(this)" aria-label="В избранное"><i class="ti ti-heart"></i></button>
+      </div>
+      <div class="listing-body">
+        <div class="listing-title">Бульдозер Shantui SD16</div>
+        <div class="listing-price">3 100 000 сом</div>
+        <div class="listing-meta">
+          <span class="listing-tag"><i class="ti ti-map-pin" aria-hidden="true"></i>Бишкек</span>
+          <span class="listing-tag"><i class="ti ti-calendar" aria-hidden="true"></i>2018</span>
+        </div>
+      </div>
+    </div>
+    <div class="listing-card">
+      <div class="listing-img"><i class="ti ti-bus" aria-hidden="true"></i>
+        <button class="listing-fav" onclick="toggleFav(this)" aria-label="В избранное"><i class="ti ti-heart"></i></button>
+      </div>
+      <div class="listing-body">
+        <div class="listing-title">Yutong ZK6119 туристический</div>
+        <div class="listing-price">6 400 000 сом</div>
+        <div class="listing-meta">
+          <span class="listing-tag"><i class="ti ti-map-pin" aria-hidden="true"></i>Бишкек</span>
+          <span class="listing-tag"><i class="ti ti-calendar" aria-hidden="true"></i>2022</span>
+        </div>
+      </div>
+    </div>
+    <div class="listing-card">
+      <div class="listing-img"><i class="ti ti-tool" aria-hidden="true"></i>
+        <button class="listing-fav" onclick="toggleFav(this)" aria-label="В избранное"><i class="ti ti-heart"></i></button>
+      </div>
+      <div class="listing-body">
+        <div class="listing-title">Двигатель Cummins 6BTA 5.9</div>
+        <div class="listing-price">280 000 сом</div>
+        <div class="listing-meta">
+          <span class="listing-tag"><i class="ti ti-map-pin" aria-hidden="true"></i>Ош</span>
+          <span class="listing-tag"><i class="ti ti-tag" aria-hidden="true"></i>Запчасти</span>
+        </div>
+      </div>
+    </div>
+    <div class="listing-card">
+      <div class="listing-img"><i class="ti ti-truck" aria-hidden="true"></i>
+        <div class="listing-badges"><span class="badge-rent">Аренда</span></div>
+        <button class="listing-fav" onclick="toggleFav(this)" aria-label="В избранное"><i class="ti ti-heart"></i></button>
+      </div>
+      <div class="listing-body">
+        <div class="listing-title">КАМАЗ 65115 самосвал</div>
+        <div class="listing-price">5 500 сом / час</div>
+        <div class="listing-meta">
+          <span class="listing-tag"><i class="ti ti-map-pin" aria-hidden="true"></i>Каракол</span>
+          <span class="listing-tag"><i class="ti ti-calendar" aria-hidden="true"></i>2017</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="alt" id="rent">
+  <div class="section-header">
+    <h2 class="section-title">Техника на карте Кыргызстана</h2>
+  </div>
+  <div class="map-wrap">
+    <i class="ti ti-map-2" aria-hidden="true"></i>
+    <p>Интерактивная карта — Google Maps API</p>
+    <div class="map-dots">
+      <div class="map-dot">Бишкек · 1 840</div>
+      <div class="map-dot">Ош · 620</div>
+      <div class="map-dot">Джалал-Абад · 380</div>
+      <div class="map-dot">Каракол · 210</div>
+      <div class="map-dot">Нарын · 94</div>
+      <div class="map-dot">Талас · 76</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header">
+    <h2 class="section-title">Наши услуги</h2>
+  </div>
+  <div class="services">
+    <div class="service-card"><div class="service-icon"><i class="ti ti-calendar" aria-hidden="true"></i></div><div><div class="service-title">Аренда техники</div><div class="service-desc">Почасовая, суточная, недельная и месячная аренда с онлайн-бронированием</div></div></div>
+    <div class="service-card"><div class="service-icon"><i class="ti ti-user-check" aria-hidden="true"></i></div><div><div class="service-title">Операторы и водители</div><div class="service-desc">Опытные операторы спецтехники и водители по всему Кыргызстану</div></div></div>
+    <div class="service-card"><div class="service-icon"><i class="ti ti-tool" aria-hidden="true"></i></div><div><div class="service-title">Ремонт техники</div><div class="service-desc">Сервисные центры и выездная диагностика</div></div></div>
+    <div class="service-card"><div class="service-icon"><i class="ti ti-truck" aria-hidden="true"></i></div><div><div class="service-title">Эвакуация и тралы</div><div class="service-desc">Перевозка тяжёлой техники по Кыргызстану и СНГ</div></div></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="alt">
+  <div class="section-header">
+    <h2 class="section-title">Отзывы клиентов</h2>
+  </div>
+  <div class="reviews">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <div class="review-text">Нашёл нужный экскаватор за минуты. Связался напрямую с владельцем — без посредников. TRUVO — это удобно!</div>
+      <div class="review-author"><div class="review-avatar">АК</div>Азамат К. · Бишкек</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <div class="review-text">Сдаём тракторы в аренду через TRUVO уже полгода. Заявок стало намного больше!</div>
+      <div class="review-author"><div class="review-avatar">МА</div>Мирлан А. · Ош</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★☆</div>
+      <div class="review-text">Купил запчасти для КамАЗа. Продавец проверенный, доставка быстрая. Рекомендую!</div>
+      <div class="review-author"><div class="review-avatar">НУ</div>Нурлан У. · Каракол</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="section-header">
+    <h2 class="section-title">Частые вопросы</h2>
+  </div>
+  <div class="faq-wrap">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Как разместить объявление? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Нажмите «Разместить», заполните карточку (имя, тип техники, фото, цена, телефон) и опубликуйте. Базовое размещение — бесплатно для всех владельцев.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Как арендовать технику? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Найдите технику с меткой «Аренда», выберите даты в календаре бронирования и отправьте заявку арендодателю. Подтверждение придёт в течение часа.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Сколько стоит VIP и TOP размещение? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">VIP объявления показываются первыми в поиске и на главной. Стоимость VIP — от 500 до 2 000 сом/7 дней. TOP — от 300 сом/неделя.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Как открыть бизнес-аккаунт? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Выберите тариф «Бизнес» при размещении или в личном кабинете. Вы получите безлимитные объявления, аналитику и приоритет в поиске — от 3 000 до 8 000 сом/мес.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Безопасно ли совершать сделки через платформу? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">Все продавцы проходят верификацию по номеру телефона. Рекомендуем встречаться лично при покупке и использовать встроенный чат для общения.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="alt" id="contacts">
+  <div class="section-header">
+    <h2 class="section-title">Контакты</h2>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-card"><i class="ti ti-phone" aria-hidden="true"></i><div><div class="contact-label">Телефон</div><div class="contact-val">+996 700 000 000</div></div></div>
+    <div class="contact-card"><i class="ti ti-mail" aria-hidden="true"></i><div><div class="contact-label">Email</div><div class="contact-val">info@truvo.kg</div></div></div>
+    <div class="contact-card"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i><div><div class="contact-label">WhatsApp</div><div class="contact-val">+996 700 000 001</div></div></div>
+    <div class="contact-card"><i class="ti ti-brand-telegram" aria-hidden="true"></i><div><div class="contact-label">Telegram</div><div class="contact-val">@truvokg</div></div></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-logo">TRU<span>VO</span></div>
+      <div class="footer-desc">Единая цифровая платформа спецтехники и коммерческого транспорта Кыргызстана. Поиск → Аренда → Продажа → Запчасти → Логистика.</div>
+      <div class="socials">
+        <div class="social-btn"><i class="ti ti-brand-instagram" aria-hidden="true"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-telegram" aria-hidden="true"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-youtube" aria-hidden="true"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-facebook" aria-hidden="true"></i></div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Платформа</h4>
+      <a href="#">Объявления</a>
+      <a href="#">Аренда техники</a>
+      <a href="#">Запчасти</a>
+      <a href="#">Услуги</a>
+      <a href="#">VIP размещение</a>
+    </div>
+    <div class="footer-col">
+      <h4>Аккаунт</h4>
+      <a href="#">Войти</a>
+      <a href="#">Регистрация</a>
+      <a href="#">Личный кабинет</a>
+      <a href="#">Бизнес-кабинет</a>
+      <a href="#">Разместить объявление</a>
+    </div>
+    <div class="footer-col">
+      <h4>Информация</h4>
+      <a href="#">О платформе</a>
+      <a href="#">Правила размещения</a>
+      <a href="#">Конфиденциальность</a>
+      <a href="#">Помощь / FAQ</a>
+      <a href="#">Партнёрам</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 TRUVO. Все права защищены.</p>
+    <p>Бишкек, Кыргызская Республика</p>
+  </div>
+</footer>
+
+<!-- FLOATING BTN -->
+<div class="float-btn">
+  <button onclick="openModal()"><i class="ti ti-plus"></i> Разместить объявление</button>
+</div>
+
+<!-- MODAL: Разместить объявление -->
+<div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="closeOnOverlay(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()" aria-label="Закрыть">&times;</button>
+    <h2 id="modal-title">Разместить объявление</h2>
+
+    <div style="margin-bottom:16px">
+      <label style="font-size:12px;color:var(--muted);font-weight:500;display:block;margin-bottom:8px">Тип объявления</label>
+      <div style="display:flex;gap:8px">
+        <button class="type-btn active" onclick="setType(this,'sale')">Продажа</button>
+        <button class="type-btn" onclick="setType(this,'rent')">Аренда</button>
+        <button class="type-btn" onclick="setType(this,'parts')">Запчасти</button>
+        <button class="type-btn" onclick="setType(this,'service')">Услуги</button>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="f-cat">Категория</label>
+        <select id="f-cat">
+          <option value="">— Выберите —</option>
+          <option>Спецтехника</option>
+          <option>Сельхозтехника</option>
+          <option>Грузовой транспорт</option>
+          <option>Автобусы</option>
+          <option>Микроавтобусы</option>
+          <option>Прицепы</option>
+          <option>Запчасти</option>
+          <option>Услуги / Аренда</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="f-subcat">Подкатегория</label>
+        <select id="f-subcat">
+          <option value="">— Выберите —</option>
+          <option>Экскаваторы</option>
+          <option>Бульдозеры</option>
+          <option>Автокраны</option>
+          <option>Погрузчики</option>
+          <option>Катки</option>
+          <option>Грейдеры</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="f-title">Заголовок объявления</label>
+      <input type="text" id="f-title" placeholder="Например: Экскаватор Komatsu PC200-8, 2019 г.">
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="f-brand">Производитель</label>
+        <input type="text" id="f-brand" placeholder="Komatsu, Volvo, КАМАЗ...">
+      </div>
+      <div class="form-group">
+        <label for="f-model">Модель</label>
+        <input type="text" id="f-model" placeholder="PC200-8">
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="f-year">Год выпуска</label>
+        <select id="f-year">
+          <option value="">— Год —</option>
+          <script>for(var y=2025;y>=1990;y--){document.write('<option>'+y+'</option>')}</script>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="f-cond">Состояние</label>
+        <select id="f-cond">
+          <option value="">— Выберите —</option>
+          <option>Новое</option>
+          <option>Отличное</option>
+          <option>Хорошее</option>
+          <option>Удовлетворительное</option>
+          <option>На запчасти</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="f-price">Цена (сом)</label>
+        <input type="number" id="f-price" placeholder="0">
+      </div>
+      <div class="form-group" id="rent-price-group" style="display:none">
+        <label for="f-rent">Цена аренды</label>
+        <input type="text" id="f-rent" placeholder="5 000 сом/сут">
+      </div>
+      <div class="form-group">
+        <label for="f-city">Город</label>
+        <select id="f-city">
+          <option value="">— Выберите —</option>
+          <option>Бишкек</option>
+          <option>Ош</option>
+          <option>Джалал-Абад</option>
+          <option>Каракол</option>
+          <option>Нарын</option>
+          <option>Талас</option>
+          <option>Токмок</option>
+          <option>Кант</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="f-desc">Описание</label>
+      <textarea id="f-desc" placeholder="Опишите состояние техники, комплектацию, историю обслуживания..."></textarea>
+    </div>
+
+    <div class="upload-zone" onclick="document.getElementById('f-photos').click()">
+      <i class="ti ti-photo-plus" aria-hidden="true"></i>
+      <p>Добавить фотографии</p>
+      <span>JPG, PNG · до 20 фото · макс. 10 МБ каждое</span>
+      <input type="file" id="f-photos" multiple accept="image/*" style="display:none" onchange="showPhotoCount(this)">
+    </div>
+    <div id="photo-count" style="font-size:12px;color:var(--gold);margin-bottom:12px;display:none"></div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="f-phone">Телефон</label>
+        <input type="tel" id="f-phone" placeholder="+996 700 000 000">
+      </div>
+      <div class="form-group">
+        <label for="f-wa">WhatsApp</label>
+        <input type="tel" id="f-wa" placeholder="+996 700 000 000">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="f-tg">Telegram</label>
+      <input type="text" id="f-tg" placeholder="@username">
+    </div>
+
+    <div style="margin-bottom:16px">
+      <label style="font-size:12px;color:var(--muted);font-weight:500;display:block;margin-bottom:10px">Тариф размещения</label>
+      <div class="plan-cards">
+        <div class="plan-card selected" onclick="selectPlan(this)">
+          <div class="plan-name">Бесплатно</div>
+          <div class="plan-price">0 сом</div>
+        </div>
+        <div class="plan-card" onclick="selectPlan(this)">
+          <div class="plan-badge">TOP</div>
+          <div class="plan-name">TOP</div>
+          <div class="plan-price">300 сом/нед</div>
+        </div>
+        <div class="plan-card" onclick="selectPlan(this)">
+          <div class="plan-badge" style="background:rgba(245,197,66,.2);color:var(--gold)">VIP</div>
+          <div class="plan-name">VIP</div>
+          <div class="plan-price">500–2 000 сом/нед</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <button class="btn-cancel" onclick="closeModal()">Отмена</button>
+      <button class="btn-submit" onclick="submitForm()"><i class="ti ti-check" style="font-size:14px"></i> Опубликовать</button>
+    </div>
+  </div>
+</div>
+
+<style>
+.type-btn{background:#0d1320;border:1px solid var(--border);color:var(--sub);padding:7px 14px;border-radius:7px;font-size:13px;cursor:pointer;transition:all .15s}
+.type-btn.active{background:rgba(245,197,66,.15);border-color:var(--gold);color:var(--gold);font-weight:600}
+.type-btn:hover{border-color:var(--gold)}
+</style>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
